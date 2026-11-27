@@ -4,6 +4,10 @@
 
 macOS用デスクトップアプリ
 
+## ダウンロード
+
+[DTP-Zipper-200.zip](https://github.com/monokano/DTP-Zipper/releases/download/2.0.0/DTP-Zipper-200.zip)
+
 ## 用途
 
 Macで作ったZIPファイルをWindowsで解凍すると、ファイル名が文字化けすることがあります。DTP Zipperは、WindowsでもMacでも文字化けしないようにZIPファイルを作るユーティリティアプリです。
