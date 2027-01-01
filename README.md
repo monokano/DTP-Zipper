@@ -8,7 +8,7 @@ macOS用デスクトップアプリ
 
 ## ダウンロード
 
-[DTP-Zipper-200.zip](https://github.com/monokano/DTP-Zipper/releases/download/2.0.0/DTP-Zipper-200.zip)
+[DTP-Zipper-201.zip](https://github.com/monokano/DTP-Zipper/releases/download/2.0.1/DTP-Zipper-201.zip)
 <br>[更新内容](https://github.com/monokano/DTP-Zipper/releases)
 
 ## 用途
